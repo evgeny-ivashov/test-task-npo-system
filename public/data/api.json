@@ -1,0 +1,228 @@
+{
+  "tenders": [
+    {
+      "id": 1,
+      "title": "Bridge construction tender",
+      "submission_date": "2024-01-15",
+      "status": "open",
+      "amount": 15000000,
+      "region": "Moscow",
+      "client": "Government company",
+      "category": "Construction"
+    },
+    {
+      "id": 2,
+      "title": "Computer equipment procurement",
+      "submission_date": "2024-02-05",
+      "status": "close",
+      "amount": 3000000,
+      "region": "Saint Petersburg",
+      "client": "Educational institution",
+      "category": "IT"
+    },
+    {
+      "id": 3,
+      "title": "Road repair",
+      "submission_date": "2024-01-20",
+      "status": "inProgress",
+      "amount": 5000000,
+      "region": "Novosibirsk",
+      "client": "Local administration",
+      "category": "Repair"
+    },
+    {
+      "id": 4,
+      "title": "Office furniture supply",
+      "submission_date": "2024-01-25",
+      "status": "open",
+      "amount": 1200000,
+      "region": "Yekaterinburg",
+      "client": "Commercial company",
+      "category": "Furniture"
+    },
+    {
+      "id": 5,
+      "title": "Website update",
+      "submission_date": "2024-02-10",
+      "status": "open",
+      "amount": 600000,
+      "region": "Moscow",
+      "client": "IT company",
+      "category": "IT"
+    },
+    {
+      "id": 6,
+      "title": "Procurement of medical equipment",
+      "submission_date": "2024-02-01",
+      "status": "close",
+      "amount": 8000000,
+      "region": "Samara",
+      "client": "Medical center",
+      "category": "Medicine"
+    },
+    {
+      "id": 7,
+      "title": "Supply of food products",
+      "submission_date": "2024-01-18",
+      "status": "inProgress",
+      "amount": 2000000,
+      "region": "Rostov",
+      "client": "Catering",
+      "category": "Food"
+    },
+    {
+      "id": 8,
+      "title": "Construction of sports complex",
+      "submission_date": "2024-02-12",
+      "status": "open",
+      "amount": 25000000,
+      "region": "Kyiv",
+      "client": "Local administration",
+      "category": "Sports"
+    },
+    {
+      "id": 9,
+      "title": "Installation of surveillance systems",
+      "submission_date": "2024-01-22",
+      "status": "close",
+      "amount": 900000,
+      "region": "Kazan",
+      "client": "Ministry of Internal Affairs",
+      "category": "Security"
+    },
+    {
+      "id": 10,
+      "title": "Training programs for schools",
+      "submission_date": "2024-02-08",
+      "status": "inProgress",
+      "amount": 1500000,
+      "region": "Tula",
+      "client": "Ministry of Education",
+      "category": "Education"
+    },
+    {
+      "id": 11,
+      "title": "Energy efficiency project",
+      "submission_date": "2024-01-30",
+      "status": "open",
+      "amount": 5000000,
+      "region": "Murmansk",
+      "client": "Energy company",
+      "category": "Energy"
+    },
+    {
+      "id": 12,
+      "title": "Supply of medical supplies",
+      "submission_date": "2024-01-28",
+      "status": "close",
+      "amount": 4000000,
+      "region": "Krasnodar",
+      "client": "Hospital",
+      "category": "Medicine"
+    },
+    {
+      "id": 13,
+      "title": "Park repair and reconstruction",
+      "submission_date": "2024-02-02",
+      "status": "open",
+      "amount": 7000000,
+      "region": "Ufa",
+      "client": "City administration",
+      "category": "Urban Works"
+    },
+    {
+      "id": 14,
+      "title": "Software procurement",
+      "submission_date": "2024-01-25",
+      "status": "inProgress",
+      "amount": 2500000,
+      "region": "Kemerovo",
+      "client": "IT company",
+      "category": "IT"
+    },
+    {
+      "id": 15,
+      "title": "Construction materials supply",
+      "submission_date": "2024-02-04",
+      "status": "open",
+      "amount": 10000000,
+      "region": "Chelyabinsk",
+      "client": "Construction company",
+      "category": "Construction"
+    },
+    {
+      "id": 16,
+      "title": "District beautification project",
+      "submission_date": "2024-01-19",
+      "status": "close",
+      "amount": 3500000,
+      "region": "Voronezh",
+      "client": "City administration",
+      "category": "Urban Development"
+    },
+    {
+      "id": 17,
+      "title": "Office equipment supply",
+      "submission_date": "2024-02-07",
+      "status": "open",
+      "amount": 950000,
+      "region": "Novosibirsk",
+      "client": "Business center",
+      "category": "IT"
+    },
+    {
+      "id": 18,
+      "title": "Staff training",
+      "submission_date": "2024-01-23",
+      "status": "inProgress",
+      "amount": 600000,
+      "region": "Ryazan",
+      "client": "Educational organization",
+      "category": "Education"
+    },
+    {
+      "id": 19,
+      "title": "Chemical materials supply",
+      "submission_date": "2024-02-09",
+      "status": "open",
+      "amount": 520000,
+      "region": "Izhevsk",
+      "client": "Chemical company",
+      "category": "Industry"
+    },
+    {
+      "id": 20,
+      "title": "Mobile app development",
+      "submission_date": "2024-01-26",
+      "status": "close",
+      "amount": 1800000,
+      "region": "Samara",
+      "client": "IT studio",
+      "category": "IT"
+    },
+    {
+      "id": 21,
+      "title": "Water supply system upgrade",
+      "submission_date": "2024-02-03",
+      "status": "inProgress",
+      "amount": 8700000,
+      "region": "Tolyatti",
+      "client": "Housing and utilities",
+      "category": "Infrastructure"
+    },
+    {
+      "id": 22,
+      "title": "School renovation",
+      "submission_date": "2024-01-21",
+      "status": "open",
+      "amount": 2500000,
+      "region": "Armavir",
+      "client": "Educational institution",
+      "category": "Education"
+    }
+  ],
+  "page": 1,
+  "perPage": 8,
+  "totalItems": 22,
+  "totalPages": 3
+}

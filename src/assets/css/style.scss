@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+}
+
+html {
+  font-family: sans-serif;
+}
+
+:root {
+  --black: #000000;
+  --white: #FFFFFF;
+  --gray: #999999;
+}
+
+button {
+  padding: 10px;
+  border-radius: 8px;
+  background: var(--black);
+  color:  var(--white);
+  border: none;
+  cursor: pointer;
+  transition: background .3s;
+
+  &:hover {
+    background: var(--gray);
+  }
+}
+
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid var(--black);
+}
